@@ -294,7 +294,7 @@ export function SkillsSection() {
                 data-skills-label
                 className="text-xs font-mono text-[var(--color-accent)] uppercase tracking-widest mb-4"
               >
-                03 — {t('heading')}
+                04 — {t('heading')}
               </p>
               <h2
                 data-skills-heading

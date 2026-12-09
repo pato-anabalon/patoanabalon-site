@@ -5,6 +5,7 @@ import {
   HeroSection,
   AboutSection,
   ExperienceSection,
+  ProjectsSection,
   SkillsSection,
   CreativeSection,
   OffScreenSection,
@@ -32,6 +33,7 @@ export default async function HomePage() {
         <HeroSection initialIsMobile={initialIsMobile} />
         <AboutSection />
         <ExperienceSection />
+        <ProjectsSection />
         <SkillsSection />
         <CreativeSection />
         <OffScreenSection />

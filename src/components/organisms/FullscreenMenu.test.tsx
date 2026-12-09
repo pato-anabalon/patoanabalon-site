@@ -49,9 +49,10 @@ describe('FullscreenMenu', () => {
   it('should render one nav entry per section', () => {
     setup();
 
-    // 6 menu sections
+    // 7 menu sections
     expect(screen.getByTestId('molecule-menu-item-about')).toBeInTheDocument();
     expect(screen.getByTestId('molecule-menu-item-experience')).toBeInTheDocument();
+    expect(screen.getByTestId('molecule-menu-item-projects')).toBeInTheDocument();
     expect(screen.getByTestId('molecule-menu-item-skills')).toBeInTheDocument();
     expect(screen.getByTestId('molecule-menu-item-creative')).toBeInTheDocument();
     expect(screen.getByTestId('molecule-menu-item-offscreen')).toBeInTheDocument();

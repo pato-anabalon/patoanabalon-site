@@ -72,7 +72,7 @@ export function CreativeSection() {
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <p data-reveal className="text-xs font-mono text-[var(--color-accent)] uppercase tracking-widest mb-4">
-          04 — {t('heading')}
+          05 — {t('heading')}
         </p>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">

@@ -16,6 +16,7 @@
   "nav": {
     "about": "About",
     "experience": "Experience",
+    "projects": "Projects",
     "skills": "Skills",
     "creative": "Creative",
     "offScreen": "Off-Screen",
@@ -138,6 +139,46 @@
       "latamCeremony": "LATAM · Award ceremony",
       "globantTeam": "Globant · Globant together 2022",
       "minkPitch": "Mink · Pitch day"
+    }
+  },
+  "projects": {
+    "heading": "Side Projects",
+    "description": "Things I build in my own time, for the love of making something new. Most of them are for friends who run Nodo, a small studio in Auckland: I lend a hand with their web work, and along the way I built them a CRM.",
+    "featured": "Featured",
+    "role": "Role",
+    "stack": "Stack",
+    "availableOn": "Available on",
+    "platforms": {
+      "web": "Web",
+      "ios": "iOS",
+      "android": "Android"
+    },
+    "items": {
+      "nodoCrm": {
+        "title": "Nodo CRM",
+        "kind": "SaaS · Web + iOS + Android",
+        "tagline": "Built for a friend who runs a trade business and was paying for several apps just to quote work and keep track of jobs. I mapped how he actually works day to day and replaced them all with one system.",
+        "highlights": [
+          "Multi-tenant by subdomain: every company gets its own brand, users and data, isolated across three layers (proxy, session and query).",
+          "Quotes customers accept and sign from their phone, with open tracking and follow-ups that stop when the customer replies.",
+          "Native iOS and Android crew app with jobs, location-verified clock-in, photos, to-dos and team chat.",
+          "Built for New Zealand: GST, NZD and Fair Trading Act pricing display out of the box."
+        ],
+        "role": "Side project, built solo: product, design and full-stack engineering.",
+        "cta": "See the product"
+      },
+      "nodoSite": {
+        "title": "Nodo",
+        "kind": "Marketing site",
+        "tagline": "The website for Nodo, the studio my friends run: branding, digital marketing and websites for service businesses in Auckland.",
+        "highlights": [
+          "Enquiry pipeline: form with file uploads routed to Trello, email and Telegram, rate-limited with Redis.",
+          "Motion-led design with GSAP, tuned for fast loads on mobile.",
+          "Their client work and case studies live here."
+        ],
+        "role": "Side project: design and development, helping out friends.",
+        "cta": "Visit nodo.co.nz"
+      }
     }
   },
   "skills": {

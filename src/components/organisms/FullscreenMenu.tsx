@@ -67,6 +67,17 @@ export function FullscreenMenu({
       gradient: "from-blue-500/40 via-emerald-500/30 to-slate-900",
     },
     {
+      id: "projects",
+      href: "#projects",
+      label: t("projects"),
+      caption:
+        locale === "es"
+          ? "Nodo CRM · Web, iOS y Android"
+          : "Nodo CRM · Web, iOS & Android",
+      visualLabel: "BUILD",
+      gradient: "from-teal-500/40 via-emerald-500/30 to-slate-900",
+    },
+    {
       id: "skills",
       href: "#skills",
       label: t("skills"),
