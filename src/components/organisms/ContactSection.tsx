@@ -31,6 +31,7 @@ const NAV_SECTIONS = [
   { id: 'hero', key: 'home' },
   { id: 'about', key: 'about' },
   { id: 'experience', key: 'experience' },
+  { id: 'projects', key: 'projects' },
   { id: 'skills', key: 'skills' },
   { id: 'creative', key: 'creative' },
   { id: 'offscreen', key: 'offScreen' },
@@ -401,7 +402,7 @@ export function ContactSection() {
           ref={labelRef}
           className="text-xs font-mono text-[var(--color-accent)] uppercase tracking-widest mb-4"
         >
-          06 — {t('heading')}
+          07 — {t('heading')}
         </p>
 
         {/* HERO MOMENT — big statement only, no photo/signature */}

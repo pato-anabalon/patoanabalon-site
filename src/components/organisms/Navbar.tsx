@@ -8,7 +8,7 @@ import { FullscreenMenu } from './FullscreenMenu'
 import { useActiveSection } from '@/hooks/useActiveSection'
 import { gsap } from '@/lib/animations/gsap'
 
-const SECTION_IDS = ['hero', 'about', 'experience', 'skills', 'creative', 'offscreen', 'contact']
+const SECTION_IDS = ['hero', 'about', 'experience', 'projects', 'skills', 'creative', 'offscreen', 'contact']
 
 export function Navbar() {
   const t = useTranslations('nav')

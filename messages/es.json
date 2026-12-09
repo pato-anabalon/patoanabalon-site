@@ -16,6 +16,7 @@
   "nav": {
     "about": "Sobre mí",
     "experience": "Experiencia",
+    "projects": "Proyectos",
     "skills": "Skills",
     "creative": "Creativo",
     "offScreen": "Off-Screen",
@@ -138,6 +139,46 @@
       "latamCeremony": "LATAM · Ceremonia de premiación",
       "globantTeam": "Globant · Globant together 2022",
       "minkPitch": "Mink · Día de pitch"
+    }
+  },
+  "projects": {
+    "heading": "Proyectos personales",
+    "description": "Cosas que construyo en mi tiempo libre, por el gusto de crear algo nuevo. La mayoría son para amigos que dirigen Nodo, un pequeño estudio en Auckland: les doy una mano con sus proyectos web y, en el camino, les construí un CRM.",
+    "featured": "Destacado",
+    "role": "Rol",
+    "stack": "Stack",
+    "availableOn": "Disponible en",
+    "platforms": {
+      "web": "Web",
+      "ios": "iOS",
+      "android": "Android"
+    },
+    "items": {
+      "nodoCrm": {
+        "title": "Nodo CRM",
+        "kind": "SaaS · Web + iOS + Android",
+        "tagline": "Lo construí para un amigo que tiene una empresa de oficios y pagaba varias aplicaciones solo para cotizar y controlar sus trabajos. Partí de cómo trabaja él en el día a día y las reemplacé todas por un solo sistema.",
+        "highlights": [
+          "Multi-empresa por subdominio: cada empresa tiene su marca, sus usuarios y sus datos, aislados en tres capas (proxy, sesión y consulta).",
+          "Cotizaciones que el cliente acepta y firma desde su teléfono, con seguimiento de apertura y recordatorios que se detienen cuando responde.",
+          "App nativa para iOS y Android para las cuadrillas: trabajos, marcaje con verificación de ubicación, fotos, tareas y chat del equipo.",
+          "Hecho para Nueva Zelanda: GST, NZD y precios según la Fair Trading Act desde el primer día."
+        ],
+        "role": "Proyecto personal, hecho solo por mí: producto, diseño e ingeniería full-stack.",
+        "cta": "Ver el producto"
+      },
+      "nodoSite": {
+        "title": "Nodo",
+        "kind": "Sitio comercial",
+        "tagline": "El sitio de Nodo, el estudio que dirigen mis amigos: branding, marketing digital y sitios web para negocios de servicios en Auckland.",
+        "highlights": [
+          "Pipeline de consultas: formulario con adjuntos que llega a Trello, email y Telegram, con rate limiting en Redis.",
+          "Diseño guiado por el movimiento con GSAP, optimizado para cargar rápido en mobile.",
+          "Ahí están sus trabajos y casos de estudio con clientes."
+        ],
+        "role": "Proyecto personal: diseño y desarrollo, como apoyo a mis amigos.",
+        "cta": "Visitar nodo.co.nz"
+      }
     }
   },
   "skills": {
